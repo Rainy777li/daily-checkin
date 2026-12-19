@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T21:53:02.618+08:00",
-  "fetch_time": "22:00",
+  "updated_at": "2026-12-20T02:07:42.479+08:00",
+  "fetch_time": "10:00",
   "categories": {
     "xunyee_check": {
       "name": "寻艺点赞",
@@ -11,34 +11,34 @@
         {
           "name": "王橹杰",
           "person_id": 198331,
-          "value": 1901,
-          "prev_value": 576,
-          "change_amount": 1325,
-          "change_percent": 230
+          "value": 282,
+          "prev_value": 1901,
+          "change_amount": -1619,
+          "change_percent": -85.2
         },
         {
           "name": "李煜东",
           "person_id": 198342,
-          "value": 603,
-          "prev_value": 188,
-          "change_amount": 415,
-          "change_percent": 220.7
+          "value": 130,
+          "prev_value": 603,
+          "change_amount": -473,
+          "change_percent": -78.4
         },
         {
           "name": "张桂源",
           "person_id": 198330,
-          "value": 589,
-          "prev_value": 172,
-          "change_amount": 417,
-          "change_percent": 242.4
+          "value": 98,
+          "prev_value": 589,
+          "change_amount": -491,
+          "change_percent": -83.4
         },
         {
           "name": "杨博文",
           "person_id": 198332,
-          "value": 520,
-          "prev_value": 163,
-          "change_amount": 357,
-          "change_percent": 219
+          "value": 70,
+          "prev_value": 520,
+          "change_amount": -450,
+          "change_percent": -86.5
         }
       ]
     }
