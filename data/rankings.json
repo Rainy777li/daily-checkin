@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:02:46.933+08:00",
+  "updated_at": "2026-12-24T10:16:43.760+08:00",
   "fetch_time": "10:00",
   "categories": {
     "xunyee_check": {
@@ -11,34 +11,34 @@
         {
           "name": "王橹杰",
           "person_id": 198331,
-          "value": 180,
+          "value": 818,
           "prev_value": 1266,
-          "change_amount": -1086,
-          "change_percent": -85.8
+          "change_amount": -448,
+          "change_percent": -35.4
         },
         {
           "name": "李煜东",
           "person_id": 198342,
-          "value": 79,
+          "value": 245,
           "prev_value": 449,
-          "change_amount": -370,
-          "change_percent": -82.4
-        },
-        {
-          "name": "张桂源",
-          "person_id": 198330,
-          "value": 70,
-          "prev_value": 314,
-          "change_amount": -244,
-          "change_percent": -77.7
+          "change_amount": -204,
+          "change_percent": -45.4
         },
         {
           "name": "杨博文",
           "person_id": 198332,
-          "value": 56,
+          "value": 219,
           "prev_value": 326,
-          "change_amount": -270,
-          "change_percent": -82.8
+          "change_amount": -107,
+          "change_percent": -32.8
+        },
+        {
+          "name": "张桂源",
+          "person_id": 198330,
+          "value": 215,
+          "prev_value": 314,
+          "change_amount": -99,
+          "change_percent": -31.5
         }
       ]
     }
